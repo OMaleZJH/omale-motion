@@ -1,0 +1,30 @@
+{
+  "name": "omale-motion",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Audio-first AI science & tech explainer animation workflow powered by Remotion, Edge-TTS, and FFmpeg.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "audio:demo": "python scripts/generate-audio.py --script projects/gpt-image-2.6/script.json --audio-dir public/demos/gpt-image-2.6/audio --timeline src/demos/gpt-image-2.6/timeline.generated.json",
+    "stills:demo": "node scripts/render.mjs --id GptImage26Explainer --mode stills --timeline src/demos/gpt-image-2.6/timeline.generated.json --stills-dir out/stills",
+    "render:demo": "node scripts/render.mjs --id GptImage26Explainer --mode render --output out/gpt-image-2.6-explainer.mp4",
+    "verify:demo": "python scripts/verify-video.py --input out/gpt-image-2.6-explainer.mp4 --frames-dir out/verify_frames"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.400",
+    "@remotion/cli": "^4.0.400",
+    "@remotion/media-utils": "^4.0.400",
+    "@remotion/renderer": "^4.0.400",
+    "@remotion/transitions": "^4.0.400",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.400"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

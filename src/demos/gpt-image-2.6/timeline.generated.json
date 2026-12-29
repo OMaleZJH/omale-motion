@@ -1,0 +1,594 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDurationSec": 92.541,
+  "durationInFrames": 2777,
+  "voice": "zh-CN-YunxiNeural",
+  "scenes": [
+    {
+      "id": "hook",
+      "chapter": "01 / 重磅发布",
+      "title": "GPT Image 2.6：直接生成 GIF 动图",
+      "startSec": 0.0,
+      "endSec": 12.178,
+      "durationSec": 12.178,
+      "startFrame": 0,
+      "endFrame": 365,
+      "durationInFrames": 365,
+      "cues": {
+        "announce": {
+          "startSec": 0.15,
+          "endSec": 4.728,
+          "localStartFrame": 4,
+          "localEndFrame": 142
+        },
+        "painpoint": {
+          "startSec": 4.878,
+          "endSec": 8.295,
+          "localStartFrame": 146,
+          "localEndFrame": 249
+        },
+        "freedom": {
+          "startSec": 8.445,
+          "endSec": 11.928,
+          "localStartFrame": 253,
+          "localEndFrame": 358
+        }
+      }
+    },
+    {
+      "id": "entry",
+      "chapter": "02 / 零门槛入口",
+      "title": "免费用户也能直接上手",
+      "startSec": 12.178,
+      "endSec": 20.183,
+      "durationSec": 8.005,
+      "startFrame": 365,
+      "endFrame": 605,
+      "durationInFrames": 240,
+      "cues": {
+        "open": {
+          "startSec": 0.15,
+          "endSec": 4.036,
+          "localStartFrame": 5,
+          "localEndFrame": 121
+        },
+        "free": {
+          "startSec": 4.186,
+          "endSec": 7.755,
+          "localStartFrame": 126,
+          "localEndFrame": 233
+        }
+      }
+    },
+    {
+      "id": "formula",
+      "chapter": "03 / 5步万能公式",
+      "title": "套用这套提示词模板",
+      "startSec": 20.183,
+      "endSec": 44.802,
+      "durationSec": 24.619,
+      "startFrame": 605,
+      "endFrame": 1344,
+      "durationInFrames": 739,
+      "cues": {
+        "upload": {
+          "startSec": 0.15,
+          "endSec": 3.621,
+          "localStartFrame": 4,
+          "localEndFrame": 109
+        },
+        "step1": {
+          "startSec": 3.771,
+          "endSec": 7.453,
+          "localStartFrame": 113,
+          "localEndFrame": 224
+        },
+        "step2": {
+          "startSec": 7.603,
+          "endSec": 11.336,
+          "localStartFrame": 228,
+          "localEndFrame": 340
+        },
+        "step3": {
+          "startSec": 11.486,
+          "endSec": 15.496,
+          "localStartFrame": 345,
+          "localEndFrame": 465
+        },
+        "step4": {
+          "startSec": 15.646,
+          "endSec": 20.653,
+          "localStartFrame": 469,
+          "localEndFrame": 620
+        },
+        "step5": {
+          "startSec": 20.803,
+          "endSec": 24.369,
+          "localStartFrame": 624,
+          "localEndFrame": 731
+        }
+      }
+    },
+    {
+      "id": "principle",
+      "chapter": "04 / 底层原理解析",
+      "title": "9张静图拼接，为什么如此丝滑？",
+      "startSec": 44.802,
+      "endSec": 61.851,
+      "durationSec": 17.049,
+      "startFrame": 1344,
+      "endFrame": 1856,
+      "durationInFrames": 512,
+      "cues": {
+        "doubt": {
+          "startSec": 0.15,
+          "endSec": 4.14,
+          "localStartFrame": 4,
+          "localEndFrame": 124
+        },
+        "worry": {
+          "startSec": 4.29,
+          "endSec": 7.954,
+          "localStartFrame": 129,
+          "localEndFrame": 239
+        },
+        "reveal": {
+          "startSec": 8.104,
+          "endSec": 12.285,
+          "localStartFrame": 243,
+          "localEndFrame": 369
+        },
+        "speed": {
+          "startSec": 12.435,
+          "endSec": 16.799,
+          "localStartFrame": 373,
+          "localEndFrame": 504
+        }
+      }
+    },
+    {
+      "id": "usecase",
+      "chapter": "05 / 创意玩法",
+      "title": "给好兄弟整活 · 表情包自由",
+      "startSec": 61.851,
+      "endSec": 69.294,
+      "durationSec": 7.442,
+      "startFrame": 1856,
+      "endFrame": 2079,
+      "durationInFrames": 223,
+      "cues": {
+        "demo": {
+          "startSec": 0.15,
+          "endSec": 3.427,
+          "localStartFrame": 4,
+          "localEndFrame": 103
+        },
+        "fun": {
+          "startSec": 3.577,
+          "endSec": 7.192,
+          "localStartFrame": 107,
+          "localEndFrame": 216
+        }
+      }
+    },
+    {
+      "id": "speed_control",
+      "chapter": "06 / 进阶·一键调速",
+      "title": "0.25x 到 2x 自由变速",
+      "startSec": 69.294,
+      "endSec": 77.518,
+      "durationSec": 8.224,
+      "startFrame": 2079,
+      "endFrame": 2326,
+      "durationInFrames": 247,
+      "cues": {
+        "edit_keep": {
+          "startSec": 0.15,
+          "endSec": 3.982,
+          "localStartFrame": 5,
+          "localEndFrame": 119
+        },
+        "rate": {
+          "startSec": 4.132,
+          "endSec": 7.974,
+          "localStartFrame": 124,
+          "localEndFrame": 239
+        }
+      }
+    },
+    {
+      "id": "frame_edit",
+      "chapter": "07 / 进阶·单帧精修",
+      "title": "哪帧不满意，就改哪一帧",
+      "startSec": 77.518,
+      "endSec": 85.077,
+      "durationSec": 7.559,
+      "startFrame": 2326,
+      "endFrame": 2552,
+      "durationInFrames": 226,
+      "cues": {
+        "select": {
+          "startSec": 0.15,
+          "endSec": 3.651,
+          "localStartFrame": 5,
+          "localEndFrame": 110
+        },
+        "modify": {
+          "startSec": 3.801,
+          "endSec": 7.309,
+          "localStartFrame": 114,
+          "localEndFrame": 219
+        }
+      }
+    },
+    {
+      "id": "outro",
+      "chapter": "08 / 总结",
+      "title": "零门槛释放你的创意",
+      "startSec": 85.077,
+      "endSec": 92.541,
+      "durationSec": 7.464,
+      "startFrame": 2552,
+      "endFrame": 2777,
+      "durationInFrames": 225,
+      "cues": {
+        "summary": {
+          "startSec": 0.15,
+          "endSec": 3.366,
+          "localStartFrame": 5,
+          "localEndFrame": 101
+        },
+        "cta": {
+          "startSec": 3.516,
+          "endSec": 6.564,
+          "localStartFrame": 105,
+          "localEndFrame": 197
+        }
+      }
+    }
+  ],
+  "subtitles": [
+    {
+      "sceneId": "hook",
+      "cue": "announce",
+      "text": "GPT Image 2.6 最亮眼的功能：直接生成 GIF 动图！",
+      "highlights": [
+        "GPT Image 2.6",
+        "GIF 动图"
+      ],
+      "startSec": 0.15,
+      "endSec": 4.728,
+      "startFrame": 4,
+      "endFrame": 142,
+      "localStartFrame": 4,
+      "localEndFrame": 142
+    },
+    {
+      "sceneId": "hook",
+      "cue": "painpoint",
+      "text": "以前做表情包，得在 PS 和 AE 里手搓大半天。",
+      "highlights": [
+        "PS",
+        "AE",
+        "手搓大半天"
+      ],
+      "startSec": 4.878,
+      "endSec": 8.295,
+      "startFrame": 146,
+      "endFrame": 249,
+      "localStartFrame": 146,
+      "localEndFrame": 249
+    },
+    {
+      "sceneId": "hook",
+      "cue": "freedom",
+      "text": "现在门槛彻底抹平，人人都能实现表情包自由！",
+      "highlights": [
+        "表情包自由",
+        "门槛彻底抹平"
+      ],
+      "startSec": 8.445,
+      "endSec": 11.928,
+      "startFrame": 253,
+      "endFrame": 358,
+      "localStartFrame": 253,
+      "localEndFrame": 358
+    },
+    {
+      "sceneId": "entry",
+      "cue": "open",
+      "text": "打开 ChatGPT 官网，点开对话框下方的创建图像。",
+      "highlights": [
+        "ChatGPT 官网",
+        "创建图像"
+      ],
+      "startSec": 12.328,
+      "endSec": 16.214,
+      "startFrame": 370,
+      "endFrame": 486,
+      "localStartFrame": 5,
+      "localEndFrame": 121
+    },
+    {
+      "sceneId": "entry",
+      "cue": "free",
+      "text": "免费用户也能用，只是生成动图会稍耗一点 Token。",
+      "highlights": [
+        "免费用户",
+        "Token"
+      ],
+      "startSec": 16.364,
+      "endSec": 19.933,
+      "startFrame": 491,
+      "endFrame": 598,
+      "localStartFrame": 126,
+      "localEndFrame": 233
+    },
+    {
+      "sceneId": "formula",
+      "cue": "upload",
+      "text": "上传一张想玩梗的图，再套用这套五步公式。",
+      "highlights": [
+        "五步公式"
+      ],
+      "startSec": 20.333,
+      "endSec": 23.804,
+      "startFrame": 610,
+      "endFrame": 714,
+      "localStartFrame": 4,
+      "localEndFrame": 109
+    },
+    {
+      "sceneId": "formula",
+      "cue": "step1",
+      "text": "第一，定形象，直接说根据我上传的这张图。",
+      "highlights": [
+        "定形象"
+      ],
+      "startSec": 23.954,
+      "endSec": 27.636,
+      "startFrame": 719,
+      "endFrame": 829,
+      "localStartFrame": 113,
+      "localEndFrame": 224
+    },
+    {
+      "sceneId": "formula",
+      "cue": "step2",
+      "text": "第二，写动作，详细描述你想让角色做的动作。",
+      "highlights": [
+        "写动作"
+      ],
+      "startSec": 27.786,
+      "endSec": 31.52,
+      "startFrame": 834,
+      "endFrame": 946,
+      "localStartFrame": 228,
+      "localEndFrame": 340
+    },
+    {
+      "sceneId": "formula",
+      "cue": "step3",
+      "text": "第三，配文字，告诉 AI 画面里要加什么梗字。",
+      "highlights": [
+        "配文字"
+      ],
+      "startSec": 31.67,
+      "endSec": 35.679,
+      "startFrame": 950,
+      "endFrame": 1070,
+      "localStartFrame": 345,
+      "localEndFrame": 465
+    },
+    {
+      "sceneId": "formula",
+      "cue": "step4",
+      "text": "第四，选风格，Q版、3D、简笔或手绘都行。",
+      "highlights": [
+        "选风格",
+        "Q版",
+        "3D"
+      ],
+      "startSec": 35.829,
+      "endSec": 40.836,
+      "startFrame": 1075,
+      "endFrame": 1225,
+      "localStartFrame": 469,
+      "localEndFrame": 620
+    },
+    {
+      "sceneId": "formula",
+      "cue": "step5",
+      "text": "第五，定比例，设好尺寸点发送就搞定！",
+      "highlights": [
+        "定比例",
+        "点击发送"
+      ],
+      "startSec": 40.986,
+      "endSec": 44.552,
+      "startFrame": 1230,
+      "endFrame": 1337,
+      "localStartFrame": 624,
+      "localEndFrame": 731
+    },
+    {
+      "sceneId": "principle",
+      "cue": "doubt",
+      "text": "一开始听说它只是九张静图连播，我没抱太大期望。",
+      "highlights": [
+        "九张静图",
+        "连播"
+      ],
+      "startSec": 44.952,
+      "endSec": 48.942,
+      "startFrame": 1349,
+      "endFrame": 1468,
+      "localStartFrame": 4,
+      "localEndFrame": 124
+    },
+    {
+      "sceneId": "principle",
+      "cue": "worry",
+      "text": "毕竟图片拼接容易卡顿，生成时间肯定也老长。",
+      "highlights": [
+        "容易卡顿"
+      ],
+      "startSec": 49.092,
+      "endSec": 52.756,
+      "startFrame": 1473,
+      "endFrame": 1583,
+      "localStartFrame": 129,
+      "localEndFrame": 239
+    },
+    {
+      "sceneId": "principle",
+      "cue": "reveal",
+      "text": "但实际体验真香，帧间衔接连贯，肉眼几乎难辨。",
+      "highlights": [
+        "衔接连贯",
+        "肉眼难辨"
+      ],
+      "startSec": 52.906,
+      "endSec": 57.087,
+      "startFrame": 1587,
+      "endFrame": 1713,
+      "localStartFrame": 243,
+      "localEndFrame": 369
+    },
+    {
+      "sceneId": "principle",
+      "cue": "speed",
+      "text": "而且生成速度和普通生一张静图差不多，甚至更快！",
+      "highlights": [
+        "单张静图",
+        "甚至更快"
+      ],
+      "startSec": 57.237,
+      "endSec": 61.601,
+      "startFrame": 1717,
+      "endFrame": 1848,
+      "localStartFrame": 373,
+      "localEndFrame": 504
+    },
+    {
+      "sceneId": "usecase",
+      "cue": "demo",
+      "text": "看这张鲸鱼娘听歌蹦跳的动图，自然又魔性。",
+      "highlights": [
+        "自然又魔性"
+      ],
+      "startSec": 62.001,
+      "endSec": 65.278,
+      "startFrame": 1860,
+      "endFrame": 1958,
+      "localStartFrame": 4,
+      "localEndFrame": 103
+    },
+    {
+      "sceneId": "usecase",
+      "cue": "fun",
+      "text": "给好兄弟整活、做小剧场都不在话下，真自由！",
+      "highlights": [
+        "好兄弟整活",
+        "小剧场"
+      ],
+      "startSec": 65.428,
+      "endSec": 69.044,
+      "startFrame": 1963,
+      "endFrame": 2071,
+      "localStartFrame": 107,
+      "localEndFrame": 216
+    },
+    {
+      "sceneId": "speed_control",
+      "cue": "edit_keep",
+      "text": "这次升级还完整保留了图片编辑能力，玩法更多。",
+      "highlights": [
+        "图片编辑能力"
+      ],
+      "startSec": 69.444,
+      "endSec": 73.276,
+      "startFrame": 2083,
+      "endFrame": 2198,
+      "localStartFrame": 5,
+      "localEndFrame": 119
+    },
+    {
+      "sceneId": "speed_control",
+      "cue": "rate",
+      "text": "下方就能一键调速，零点二五倍慢放到两倍加速。",
+      "highlights": [
+        "一键调速",
+        "0.25x ~ 2x"
+      ],
+      "startSec": 73.426,
+      "endSec": 77.268,
+      "startFrame": 2203,
+      "endFrame": 2318,
+      "localStartFrame": 124,
+      "localEndFrame": 239
+    },
+    {
+      "sceneId": "frame_edit",
+      "cue": "select",
+      "text": "细节不完美就点右下角编辑，再选中那一帧。",
+      "highlights": [
+        "右下角编辑",
+        "选中那一帧"
+      ],
+      "startSec": 77.668,
+      "endSec": 81.169,
+      "startFrame": 2330,
+      "endFrame": 2435,
+      "localStartFrame": 5,
+      "localEndFrame": 110
+    },
+    {
+      "sceneId": "frame_edit",
+      "cue": "modify",
+      "text": "点一下要改的位置，比如把字小一点再发送即可。",
+      "highlights": [
+        "字小一点",
+        "单帧微调"
+      ],
+      "startSec": 81.319,
+      "endSec": 84.827,
+      "startFrame": 2440,
+      "endFrame": 2545,
+      "localStartFrame": 114,
+      "localEndFrame": 219
+    },
+    {
+      "sceneId": "outro",
+      "cue": "summary",
+      "text": "不用啃高门槛修图软件，和 AI 对话就能出片。",
+      "highlights": [
+        "和 AI 对话",
+        "零门槛"
+      ],
+      "startSec": 85.227,
+      "endSec": 88.443,
+      "startFrame": 2557,
+      "endFrame": 2653,
+      "localStartFrame": 5,
+      "localEndFrame": 101
+    },
+    {
+      "sceneId": "outro",
+      "cue": "cta",
+      "text": "不说了，我去多做几张玩梗图，我们下期见！",
+      "highlights": [
+        "玩梗图",
+        "下期见"
+      ],
+      "startSec": 88.593,
+      "endSec": 91.641,
+      "startFrame": 2658,
+      "endFrame": 2749,
+      "localStartFrame": 105,
+      "localEndFrame": 197
+    }
+  ]
+}

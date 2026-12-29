@@ -1,0 +1,262 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+6%",
+  "pitch": "+0Hz",
+  "lineGapMs": 150,
+  "scenes": [
+    {
+      "id": "hook",
+      "chapter": "01 / 重磅发布",
+      "title": "GPT Image 2.6：直接生成 GIF 动图",
+      "leadInMs": 250,
+      "leadOutMs": 400,
+      "lines": [
+        {
+          "cue": "announce",
+          "text": "GPT Image 2.6 最亮眼的功能：直接生成 GIF 动图！",
+          "highlights": [
+            "GPT Image 2.6",
+            "GIF 动图"
+          ]
+        },
+        {
+          "cue": "painpoint",
+          "text": "以前做表情包，得在 PS 和 AE 里手搓大半天。",
+          "highlights": [
+            "PS",
+            "AE",
+            "手搓大半天"
+          ]
+        },
+        {
+          "cue": "freedom",
+          "text": "现在门槛彻底抹平，人人都能实现表情包自由！",
+          "highlights": [
+            "表情包自由",
+            "门槛彻底抹平"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "chapter": "02 / 零门槛入口",
+      "title": "免费用户也能直接上手",
+      "leadInMs": 220,
+      "leadOutMs": 380,
+      "lines": [
+        {
+          "cue": "open",
+          "text": "打开 ChatGPT 官网，点开对话框下方的创建图像。",
+          "highlights": [
+            "ChatGPT 官网",
+            "创建图像"
+          ]
+        },
+        {
+          "cue": "free",
+          "text": "免费用户也能用，只是生成动图会稍耗一点 Token。",
+          "highlights": [
+            "免费用户",
+            "Token"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula",
+      "chapter": "03 / 5步万能公式",
+      "title": "套用这套提示词模板",
+      "leadInMs": 220,
+      "leadOutMs": 420,
+      "lines": [
+        {
+          "cue": "upload",
+          "text": "上传一张想玩梗的图，再套用这套五步公式。",
+          "highlights": [
+            "五步公式"
+          ]
+        },
+        {
+          "cue": "step1",
+          "text": "第一，定形象，直接说根据我上传的这张图。",
+          "highlights": [
+            "定形象"
+          ]
+        },
+        {
+          "cue": "step2",
+          "text": "第二，写动作，详细描述你想让角色做的动作。",
+          "highlights": [
+            "写动作"
+          ]
+        },
+        {
+          "cue": "step3",
+          "text": "第三，配文字，告诉 AI 画面里要加什么梗字。",
+          "highlights": [
+            "配文字"
+          ]
+        },
+        {
+          "cue": "step4",
+          "text": "第四，选风格，Q版、3D、简笔或手绘都行。",
+          "highlights": [
+            "选风格",
+            "Q版",
+            "3D"
+          ]
+        },
+        {
+          "cue": "step5",
+          "text": "第五，定比例，设好尺寸点发送就搞定！",
+          "highlights": [
+            "定比例",
+            "点击发送"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principle",
+      "chapter": "04 / 底层原理解析",
+      "title": "9张静图拼接，为什么如此丝滑？",
+      "leadInMs": 240,
+      "leadOutMs": 420,
+      "lines": [
+        {
+          "cue": "doubt",
+          "text": "一开始听说它只是九张静图连播，我没抱太大期望。",
+          "highlights": [
+            "九张静图",
+            "连播"
+          ]
+        },
+        {
+          "cue": "worry",
+          "text": "毕竟图片拼接容易卡顿，生成时间肯定也老长。",
+          "highlights": [
+            "容易卡顿"
+          ]
+        },
+        {
+          "cue": "reveal",
+          "text": "但实际体验真香，帧间衔接连贯，肉眼几乎难辨。",
+          "highlights": [
+            "衔接连贯",
+            "肉眼难辨"
+          ]
+        },
+        {
+          "cue": "speed",
+          "text": "而且生成速度和普通生一张静图差不多，甚至更快！",
+          "highlights": [
+            "单张静图",
+            "甚至更快"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "usecase",
+      "chapter": "05 / 创意玩法",
+      "title": "给好兄弟整活 · 表情包自由",
+      "leadInMs": 220,
+      "leadOutMs": 360,
+      "lines": [
+        {
+          "cue": "demo",
+          "text": "看这张鲸鱼娘听歌蹦跳的动图，自然又魔性。",
+          "highlights": [
+            "自然又魔性"
+          ]
+        },
+        {
+          "cue": "fun",
+          "text": "给好兄弟整活、做小剧场都不在话下，真自由！",
+          "highlights": [
+            "好兄弟整活",
+            "小剧场"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speed_control",
+      "chapter": "06 / 进阶·一键调速",
+      "title": "0.25x 到 2x 自由变速",
+      "leadInMs": 220,
+      "leadOutMs": 380,
+      "lines": [
+        {
+          "cue": "edit_keep",
+          "text": "这次升级还完整保留了图片编辑能力，玩法更多。",
+          "highlights": [
+            "图片编辑能力"
+          ]
+        },
+        {
+          "cue": "rate",
+          "text": "下方就能一键调速，零点二五倍慢放到两倍加速。",
+          "highlights": [
+            "一键调速",
+            "0.25x ~ 2x"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frame_edit",
+      "chapter": "07 / 进阶·单帧精修",
+      "title": "哪帧不满意，就改哪一帧",
+      "leadInMs": 220,
+      "leadOutMs": 380,
+      "lines": [
+        {
+          "cue": "select",
+          "text": "细节不完美就点右下角编辑，再选中那一帧。",
+          "highlights": [
+            "右下角编辑",
+            "选中那一帧"
+          ]
+        },
+        {
+          "cue": "modify",
+          "text": "点一下要改的位置，比如把字小一点再发送即可。",
+          "highlights": [
+            "字小一点",
+            "单帧微调"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "chapter": "08 / 总结",
+      "title": "零门槛释放你的创意",
+      "leadInMs": 240,
+      "leadOutMs": 700,
+      "lines": [
+        {
+          "cue": "summary",
+          "text": "不用啃高门槛修图软件，和 AI 对话就能出片。",
+          "highlights": [
+            "和 AI 对话",
+            "零门槛"
+          ]
+        },
+        {
+          "cue": "cta",
+          "text": "不说了，我去多做几张玩梗图，我们下期见！",
+          "highlights": [
+            "玩梗图",
+            "下期见"
+          ]
+        }
+      ]
+    }
+  ]
+}
